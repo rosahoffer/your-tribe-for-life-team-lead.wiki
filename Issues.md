@@ -1,6 +1,6 @@
 **Feedback Verbetering in Wireflow-taken**
 
-In de recente deeltaak voor het optimaliseren van wireflows (*wireflow fix-the-flow*), heb ik proactief en constructief feedback gegeven aan verschillende studenten om de helderheid en begrijpelijkheid van hun ontwerpen te vergroten.
+In de recente deeltaak voor het optimaliseren van wireflows (*fix-the-flow-wireflow*), heb ik proactief en constructief feedback gegeven aan verschillende studenten om de helderheid en begrijpelijkheid van hun ontwerpen te vergroten.
 
 Een van de belangrijkste punten van feedback was gericht op Tristan's ontwerp, waarbij ik suggereerde om pijlen te gebruiken in plaats van lijnen. Dit eenvoudige maar effectieve advies zorgt ervoor dat de gebruiker duidelijk ziet naar welke staat het ontwerp wijst, wat de algemene begrijpelijkheid van de wireflow aanzienlijk verbetert.
 
